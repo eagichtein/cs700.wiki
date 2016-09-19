@@ -4,6 +4,16 @@
 
 |Date| Speakers| Topics | Materials |
 |:---:|---|---|---|
-|8/26/2016|Research Highlights: Prof. Lars Ruthotto `<br>` Prof. Eugene Agichtein`<br>` Prof. Jinho Choi | Inverse Problems (Ruthotto)`<br>`Information Retrieval and Web Search (Agichtein)`<br>`Natural Language Processing (Choi)||
-|9/2/2016 | Research Highlights: Prof. Joyce Ho`<br>`Prof. Davide Fossati`<br>`Prof. Li Xiong | Data Mining (Ho)`<br>`CS Education (Fossati)`<br>` Data and Privacy (Xiong) ||
+|8/26/2016|Research Highlights  
+Prof. Lars Ruthotto  
+Prof. Eugene Agichtein  Prof. Jinho Choi| 
+Inverse Problems (Ruthotto)  
+Information Retrieval and Web Search (Agichtein)  
+Natural Language Processing (Choi)||
+|9/2/2016 | Research Highlights:  
+Prof. Joyce Ho  
+Prof. Davide Fossati  
+Prof. Li Xiong | Data Mining (Ho)   
+CS Education (Fossati)   
+Data and Privacy (Xiong) ||
 
